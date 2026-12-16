@@ -1,120 +1,318 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Q Stamps | Online Catalogue</title>
+<meta name="description" content="Q Stamps online catalogue: customized self-inking, pre-inked, personalized and custom logo stamps for business, office, professional and personal use.">
+<meta name="theme-color" content="#123C30">
 
-<style>
-    * {
-        box-sizing: border-box;
-    }
-
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-        background: #f5f5f5;
-        color: #222;
-    }
-
-    header {
-        background: #111111;
-        color: white;
-        text-align: center;
-        padding: 40px 20px;
-    }
-
-    header h1 {
-        font-size: 42px;
-        margin: 0;
-    }
-
-    header p {
-        color: #dddddd;
-    }
-
-    .welcome {
-        max-width: 800px;
-        margin: auto;
-        padding: 30px 20px;
-        text-align: center;
-    }
-
-    .catalogue {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
-        max-width: 1000px;
-        margin: auto;
-        padding: 15px;
-    }
-
-    .product {
-        background: white;
-        border-radius: 12px;
-        padding: 20px 10px;
-        text-align: center;
-        box-shadow: 0 2px 8px #00000010;
-    }
-
-    .product h3 {
-        font-size: 16px;
-    }
-
-    footer {
-        background: #111111;
-        color: white;
-        padding: 25px;
-        margin-top: 30px;
-        text-align: center;
-    }
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
 <body>
 
-<header>
-    <h1>Q STAMPS</h1>
-    <p>Your Design. Your Identity. Your Stamp.</p>
+<!-- Reusable icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-stamp" viewBox="0 0 48 48">
+        <path d="M18 6h12a3 3 0 0 1 3 3v3a6 6 0 0 1-3 5.2V24h9a3 3 0 0 1 3 3v5H6v-5a3 3 0 0 1 3-3h9v-6.8A6 6 0 0 1 15 12V9a3 3 0 0 1 3-3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M8 36h32M12 41h24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-messenger" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.44 3.14 7.17.16.15.26.35.27.57l.05 1.78c.02.57.6.94 1.12.71l1.98-.87c.17-.08.36-.09.53-.04.91.25 1.88.38 2.91.38 5.64 0 10-4.13 10-9.7S17.64 2 12 2Zm6 7.46-2.94 4.66a1.5 1.5 0 0 1-2.17.4l-2.34-1.75a.6.6 0 0 0-.72 0l-3.16 2.4c-.42.32-.97-.18-.69-.63l2.94-4.66a1.5 1.5 0 0 1 2.17-.4l2.34 1.75a.6.6 0 0 0 .72 0l3.16-2.4c.42-.32.97.18.69.63Z"/>
+    </symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+    <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Q Stamps home">
+            <!-- Logo: add your logo file as logo.png in the site root. The text wordmark shows until then. -->
+            <img class="brand-logo" src="logo.png" alt="Q Stamps" width="160" height="48"
+                 onerror="this.parentNode.classList.add('no-logo')">
+            <span class="brand-wordmark" aria-hidden="true"><b>Q</b> Stamps</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+            <span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#catalogue">Catalogue</a></li>
+                <li><a href="#order">How to Order</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a class="btn btn-gold btn-sm nav-cta" href="#contact" data-messenger>
+                <svg class="icon" aria-hidden="true"><use href="#i-messenger"/></svg>
+                Inquire
+            </a>
+        </nav>
+    </div>
 </header>
 
-<section class="welcome">
-    <h2>Our Product Catalogue</h2>
-    <p>
-        Discover customized stamps for business,
-        office, professional, and personal use.
-    </p>
-</section>
+<main id="main">
 
-<section class="catalogue">
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-inner">
+            <div class="hero-copy">
+                <p class="eyebrow">Customized Stamp Solutions</p>
+                <h1 class="hero-title">Make Your Mark <em>with Q&nbsp;Stamps.</em></h1>
+                <p class="hero-lead">Your Design. Your Identity. Your Stamp. Customized stamps for business, office, professional and personal use.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-gold" href="#catalogue">
+                        Browse the Catalogue
+                        <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                    </a>
+                    <a class="btn btn-outline-light" href="#contact" data-messenger>
+                        <svg class="icon" aria-hidden="true"><use href="#i-messenger"/></svg>
+                        Send an Inquiry
+                    </a>
+                </div>
+                <ul class="hero-uses" aria-label="Made for">
+                    <li>Business</li><li>Office</li><li>Professional</li><li>Personal</li>
+                </ul>
+            </div>
 
-    <div class="product">
-        <h3>Self-Inking Stamps</h3>
-        <p>View Collection</p>
+            <div class="hero-art" aria-hidden="true">
+                <svg class="seal" viewBox="0 0 400 400">
+                    <defs>
+                        <path id="seal-path" d="M200,200 m-150,0 a150,150 0 1,1 300,0 a150,150 0 1,1 -300,0"/>
+                    </defs>
+                    <circle cx="200" cy="200" r="192" class="seal-fill"/>
+                    <circle cx="200" cy="200" r="184" class="seal-ring"/>
+                    <circle cx="200" cy="200" r="176" class="seal-ring seal-ring-thin"/>
+                    <circle cx="200" cy="200" r="124" class="seal-ring seal-ring-thin"/>
+                    <g class="seal-spin">
+                        <text class="seal-text">
+                            <textPath href="#seal-path" textLength="930" lengthAdjust="spacing">YOUR DESIGN · YOUR IDENTITY · YOUR STAMP · Q STAMPS ·</textPath>
+                        </text>
+                    </g>
+                    <text x="200" y="236" text-anchor="middle" class="seal-q">Q</text>
+                    <text x="200" y="272" text-anchor="middle" class="seal-sub">STAMPS</text>
+                </svg>
+                <div class="hero-note">
+                    <span class="hero-note-dot"></span>
+                    Made to order from your design
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="section collections-section" id="collections">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <p class="eyebrow eyebrow-dark">Our Product Catalogue</p>
+                <h2 class="section-title">Shop by Collection</h2>
+                <p class="section-lead">Discover customized stamps for business, office, professional, and personal use.</p>
+            </div>
+
+            <!-- To use real photos, replace a .ph-collection block with:
+                 <img src="images/your-photo.jpg" alt="..." loading="lazy"> -->
+            <div class="collections">
+                <a class="collection" href="#catalogue" data-filter="self-inking" data-reveal>
+                    <div class="collection-media">
+                        <div class="ph ph-collection">
+                            <svg class="ph-icon" aria-hidden="true"><use href="#i-stamp"/></svg>
+                            <span class="ph-label">Collection photo</span>
+                        </div>
+                    </div>
+                    <div class="collection-body">
+                        <span class="collection-num">01</span>
+                        <h3>Self-Inking Stamps</h3>
+                        <p>A built-in ink pad re-inks the stamp with every press.</p>
+                        <span class="collection-link">View Collection <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </div>
+                </a>
+
+                <a class="collection" href="#catalogue" data-filter="pre-inked" data-reveal>
+                    <div class="collection-media">
+                        <div class="ph ph-collection">
+                            <svg class="ph-icon" aria-hidden="true"><use href="#i-stamp"/></svg>
+                            <span class="ph-label">Collection photo</span>
+                        </div>
+                    </div>
+                    <div class="collection-body">
+                        <span class="collection-num">02</span>
+                        <h3>Pre-Inked Stamps</h3>
+                        <p>Ink is held inside the stamp for clean, crisp impressions.</p>
+                        <span class="collection-link">View Collection <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </div>
+                </a>
+
+                <a class="collection" href="#catalogue" data-filter="personalized" data-reveal>
+                    <div class="collection-media">
+                        <div class="ph ph-collection">
+                            <svg class="ph-icon" aria-hidden="true"><use href="#i-stamp"/></svg>
+                            <span class="ph-label">Collection photo</span>
+                        </div>
+                    </div>
+                    <div class="collection-body">
+                        <span class="collection-num">03</span>
+                        <h3>Personalized Stamps</h3>
+                        <p>Names, signatures and messages made just for you.</p>
+                        <span class="collection-link">View Collection <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </div>
+                </a>
+
+                <a class="collection" href="#catalogue" data-filter="custom-logo" data-reveal>
+                    <div class="collection-media">
+                        <div class="ph ph-collection">
+                            <svg class="ph-icon" aria-hidden="true"><use href="#i-stamp"/></svg>
+                            <span class="ph-label">Collection photo</span>
+                        </div>
+                    </div>
+                    <div class="collection-body">
+                        <span class="collection-num">04</span>
+                        <h3>Custom Logo Stamps</h3>
+                        <p>Your brand mark, reproduced as a stamp.</p>
+                        <span class="collection-link">View Collection <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalogue -->
+    <section class="section catalogue-section" id="catalogue">
+        <div class="container">
+            <div class="section-head section-head-split" data-reveal>
+                <div>
+                    <p class="eyebrow eyebrow-dark">Products</p>
+                    <h2 class="section-title">The Catalogue</h2>
+                </div>
+                <p class="placeholder-notice">
+                    <span class="notice-badge">Note</span>
+                    Product details are still being finalized. Anything marked <strong>“To be added”</strong> is a placeholder. Message us for current sizes and prices.
+                </p>
+            </div>
+
+            <div class="toolbar" role="search">
+                <label class="search" for="product-search">
+                    <span class="visually-hidden">Search products</span>
+                    <svg class="icon search-icon" aria-hidden="true"><use href="#i-search"/></svg>
+                    <input id="product-search" type="search" placeholder="Search by name, item code or category" autocomplete="off" enterkeyhint="search">
+                    <button class="search-clear" type="button" aria-label="Clear search" hidden>
+                        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+                    </button>
+                </label>
+                <div class="filters" role="group" aria-label="Filter by category" id="filters"></div>
+            </div>
+
+            <p class="results-count" id="results-count" aria-live="polite"></p>
+
+            <div class="product-grid" id="product-grid">
+                <!-- Loading skeletons, replaced by JavaScript -->
+                <div class="card card-skeleton" aria-hidden="true"><div class="sk sk-media"></div><div class="sk sk-line"></div><div class="sk sk-line sk-short"></div></div>
+                <div class="card card-skeleton" aria-hidden="true"><div class="sk sk-media"></div><div class="sk sk-line"></div><div class="sk sk-line sk-short"></div></div>
+                <div class="card card-skeleton" aria-hidden="true"><div class="sk sk-media"></div><div class="sk sk-line"></div><div class="sk sk-line sk-short"></div></div>
+                <div class="card card-skeleton" aria-hidden="true"><div class="sk sk-media"></div><div class="sk sk-line"></div><div class="sk sk-line sk-short"></div></div>
+            </div>
+
+            <div class="empty-state" id="empty-state" hidden>
+                <svg class="empty-icon" aria-hidden="true"><use href="#i-stamp"/></svg>
+                <h3>No matching stamps</h3>
+                <p>Try a different word or item code, or look through all categories.</p>
+                <button class="btn btn-green btn-sm" type="button" id="reset-filters">Show all products</button>
+            </div>
+
+            <noscript>
+                <p class="placeholder-notice">Turn on JavaScript to browse and search the catalogue, or message us on Facebook Messenger.</p>
+            </noscript>
+        </div>
+    </section>
+
+    <!-- How to order -->
+    <section class="section order-section" id="order">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <p class="eyebrow eyebrow-dark">Simple process</p>
+                <h2 class="section-title">How to Order</h2>
+            </div>
+            <ol class="steps">
+                <li class="step" data-reveal>
+                    <span class="step-num">1</span>
+                    <h3>Choose a stamp</h3>
+                    <p>Browse the catalogue and note the product name or item code.</p>
+                </li>
+                <li class="step" data-reveal>
+                    <span class="step-num">2</span>
+                    <h3>Send your design</h3>
+                    <p>Message us on Messenger with your text, logo or layout idea.</p>
+                </li>
+                <li class="step" data-reveal>
+                    <span class="step-num">3</span>
+                    <h3>Confirm and receive</h3>
+                    <p>We confirm the details and price with you, then make your stamp.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-card" data-reveal>
+                <div>
+                    <p class="eyebrow">Inquiries</p>
+                    <h2>Have a design in mind?</h2>
+                    <p>Send us your idea on Messenger and we'll help you turn it into a stamp.</p>
+                </div>
+                <a class="btn btn-gold" href="#contact" data-messenger>
+                    <svg class="icon" aria-hidden="true"><use href="#i-messenger"/></svg>
+                    Message us on Messenger
+                </a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <a class="brand brand-footer" href="#top" aria-label="Back to top">
+            <img class="brand-logo" src="logo.png" alt="Q Stamps" width="160" height="48" loading="lazy"
+                 onerror="this.parentNode.classList.add('no-logo')">
+            <span class="brand-wordmark" aria-hidden="true"><b>Q</b> Stamps</span>
+        </a>
+        <p class="footer-tag">Q Stamps | Customized Stamp Solutions</p>
+        <nav class="footer-nav" aria-label="Footer">
+            <a href="#collections">Collections</a>
+            <a href="#catalogue">Catalogue</a>
+            <a href="#order">How to Order</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <p class="footer-copy">&copy; <span id="year"></span> Q Stamps. All rights reserved.</p>
     </div>
-
-    <div class="product">
-        <h3>Pre-Inked Stamps</h3>
-        <p>View Collection</p>
-    </div>
-
-    <div class="product">
-        <h3>Personalized Stamps</h3>
-        <p>View Collection</p>
-    </div>
-
-    <div class="product">
-        <h3>Custom Logo Stamps</h3>
-        <p>View Collection</p>
-    </div>
-
-</section>
-
-<footer>
-    Q Stamps | Customized Stamp Solutions
 </footer>
 
+<!-- Floating Messenger button -->
+<a class="fab" href="#contact" data-messenger aria-label="Message Q Stamps on Messenger">
+    <svg class="icon" aria-hidden="true"><use href="#i-messenger"/></svg>
+    <span class="fab-label">Chat with us</span>
+</a>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/products.js" defer></script>
+<script src="assets/js/app.js" defer></script>
 </body>
 </html>
